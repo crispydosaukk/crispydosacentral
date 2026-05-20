@@ -1,0 +1,79 @@
+{
+  "name": "crispy-dosa-web",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@fontsource/roboto": "^5.1.1",
+    "@mui/icons-material": "^5.15.14",
+    "@mui/material": "^5.15.14",
+    "@mui/system": "^5.15.14",
+    "@mui/x-data-grid": "^5.17.26",
+    "@mui/x-date-pickers": "^5.0.20",
+    "@radix-ui/react-dialog": "^1.1.4",
+    "@radix-ui/react-slot": "^1.1.1",
+    "@sendgrid/mail": "^8.1.3",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^13.5.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "date-fns": "^2.30.0",
+    "dayjs": "^1.11.13",
+    "file-saver": "^2.0.5",
+    "firebase": "^10.14.1",
+    "firebase-admin": "^12.4.0",
+    "firebase-functions": "^5.1.1",
+    "html2pdf.js": "^0.10.2",
+    "jspdf-autotable": "^3.8.4",
+    "lodash.debounce": "^4.0.8",
+    "lucide-react": "^0.469.0",
+    "luxon": "^3.5.0",
+    "moment": "^2.30.1",
+    "pdf-lib": "^1.17.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hook-form": "^7.54.2",
+    "react-input-mask": "^2.0.4",
+    "react-router-dom": "^6.26.1",
+    "react-scripts": "5.0.1",
+    "recharts": "^2.15.4",
+    "shadcn-ui": "^0.9.4",
+    "styled-components": "^6.1.16",
+    "tailwind-merge": "^2.6.0",
+    "uuid": "^10.0.0",
+    "web-vitals": "^2.1.4",
+    "xlsx": "^0.18.5"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-keywords": "^5.1.0"
+  }
+}
