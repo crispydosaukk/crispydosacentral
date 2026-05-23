@@ -34,6 +34,7 @@ import NotificationsIcon from "@mui/icons-material/Notifications";
 import ShopIcon from '@mui/icons-material/Shop';
 import TipsAndUpdatesIcon from '@mui/icons-material/TipsAndUpdates';
 import NotificationAddIcon from '@mui/icons-material/NotificationAdd';
+import HistoryIcon from '@mui/icons-material/History';
 import { useAuth } from "../auth-context";
 import LOGO from '../assets/abLogo.svg';
 
@@ -103,6 +104,15 @@ const Sidebar = ({ onCollapse }) => {
         badge: null,
         description: "Active Orders",
         roles: ["superadmin"] // superadmin + admin
+      },
+      {
+        path: "/order-dashboard",
+        icon: HistoryIcon,
+        text: "Order Dashboard",
+        color: "#0288D1",
+        badge: null,
+        description: "Order tracking & analytics",
+        roles: ["superadmin", "admin"]
       },
       {
         path: "/ConsolidatedInvoiceScreen",

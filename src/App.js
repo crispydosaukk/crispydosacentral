@@ -20,6 +20,7 @@ import WasteManagementTab from "./screens/WasteManagementTab";
 import ItemTrackingTab from "./screens/ItemTrackingTab";
 import MandatoryItemsScreen from "./screens/MandatoryItemsScreen";
 import CutoffNotificationsSettings from "./screens/CutoffNotificationsSettings";
+import OrderDashboard from "./screens/OrderDashboard";
 
 // Enhanced theme for Crispy Dosa
 const theme = createTheme({
@@ -179,10 +180,11 @@ const AppRoutes = () => {
             <Route path="/inventory" element={<Inventory />} />
             <Route path="/ingredients" element={<IngredientsScreen />} />
             <Route path="/invoices" element={<Invoices />} />
+            <Route path="/order-dashboard" element={<OrderDashboard />} />
             <Route path="/ConsolidatedInvoiceScreen" element={<ConsolidatedInvoiceScreen />} />
             <Route path="/purchaseInventory" element={<PurchaseInventory />} />
             <Route path="/purchaseOrder" element={<PurchaseOrder />} />
-             <Route path="/MandatoryItemsScreen" element={<MandatoryItemsScreen />} />
+            <Route path="/MandatoryItemsScreen" element={<MandatoryItemsScreen />} />
             <Route path="/waste-management" element={<WasteManagementTab />} />
             <Route path="/cutoff-notifications" element={<CutoffNotificationsSettings />} />
             {userRole === "superadmin" && (
